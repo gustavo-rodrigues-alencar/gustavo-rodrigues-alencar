@@ -1,16 +1,24 @@
 ## Hi there 👋
 
-<!--
-**gustavo-rodrigues-alencar/gustavo-rodrigues-alencar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá, eu sou o Gustavo Alencar 👋
 
-Here are some ideas to get you started:
+💻 **Front-end Developer em formação**  
+📚 Estudante de **Análise e Desenvolvimento de Sistemas**  
+🚀 Apaixonado por **desenvolvimento pessoal** e tecnologia  
+🎯 Buscando **estágio e crescimento na área de programação**  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Minhas Skills
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/> 
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/> 
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+
+---
+
+### 💡 Sobre mim
+- Autoconfiante e proativo  
+- Foco em aprender constantemente  
+- Participante do DevClub  
+
+🔗 [LinkedIn](https://www.linkedin.com/in/gustavo-alencar-088480352)
