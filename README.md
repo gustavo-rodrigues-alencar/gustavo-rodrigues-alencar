@@ -2,7 +2,7 @@
 
 # Olá, eu sou o Gustavo Alencar 👋
 
-💻 **Front-end Developer em formação**  
+💻 **Full Stack em formação**  
 📚 Estudante de **Análise e Desenvolvimento de Sistemas**  
 🚀 Apaixonado por **desenvolvimento pessoal** e tecnologia  
 🎯 Buscando **estágio e crescimento na área de programação**  
